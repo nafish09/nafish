@@ -1,4 +1,4 @@
-# nafish
+# nafish09
 # Hi, I'm Nafish Arshad 👋
 
 I am a 3rd-year B.Tech student specializing in Artificial Intelligence at Aligarh Muslim University. I build intelligent systems and automated workflows.
